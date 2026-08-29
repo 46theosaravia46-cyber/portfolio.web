@@ -24,6 +24,13 @@ export function FeaturedProjects() {
       isBackend: false,
     },
     {
+      liveUrl: "https://github.com/saraviadev", // Replace with real url if any
+      githubUrl: "https://github.com/saraviadev", // Replace with real repo if any
+      image: "/projects/inmobiliaria.jpeg",
+      imagePlaceholder: "Captura Frontend Inmobiliaria",
+      isBackend: false,
+    },
+    {
       liveUrl: null,
       githubUrl: "https://github.com/saraviadev/ecommerce-api-utn",
       image: "/projects/backend_ecommerce.png",

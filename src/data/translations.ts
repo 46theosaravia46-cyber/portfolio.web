@@ -48,16 +48,16 @@ export const translations = {
       subtitle: "Showcasing backend architectures, fullstack products, and scalable APIs built during the UTN program and independent freelance work.",
       items: [
         {
-          title: "Premium Real Estate Platform (Showcase)",
-          description: "A high-end frontend showcase tailored for the real estate niche. Features a modern, fully responsive UI with smooth animations, advanced property catalog layouts, and a conversion-focused design.",
-          architecture: ["Next.js", "React", "Tailwind CSS", "Framer Motion"],
-          metrics: ["Frontend Demo", "High Conversion UI", "Responsive"]
-        },
-        {
           title: "Looserfit Web & E-Commerce",
           description: "A premium high-performance interactive clothing brand and e-commerce platform. Features dynamic cataloging, secure payment gateways, and a custom administrative dashboard.",
           architecture: ["React", "Node.js", "Express", "Tailwind CSS", "MongoDB"],
           metrics: ["Production Live", "Payment Gateway", "Admin Panel"]
+        },
+        {
+          title: "Premium Real Estate Platform (Showcase)",
+          description: "A high-end frontend showcase tailored for the real estate niche. Features a modern, fully responsive UI with smooth animations, advanced property catalog layouts, and a conversion-focused design.",
+          architecture: ["Next.js", "React", "Tailwind CSS", "Framer Motion"],
+          metrics: ["Frontend Demo", "High Conversion UI", "Responsive"]
         },
         {
           title: "UTN E-Commerce Backend Architecture",
@@ -272,16 +272,16 @@ export const translations = {
       subtitle: "Exhibiendo arquitecturas backend, productos fullstack y APIs escalables construidas durante el programa de la UTN y trabajo freelance independiente.",
       items: [
         {
-          title: "Plataforma Inmobiliaria Premium (Showcase)",
-          description: "Una demo frontend de alta gama diseñada específicamente para el nicho inmobiliario. Cuenta con una interfaz moderna y totalmente responsiva, animaciones fluidas y un diseño de catálogo de propiedades orientado a la conversión.",
-          architecture: ["Next.js", "React", "Tailwind CSS", "Framer Motion"],
-          metrics: ["Demo Frontend", "UI de Alta Conversión", "Responsivo"]
-        },
-        {
           title: "Looserfit Web & E-Commerce",
           description: "Una plataforma e-commerce completa y marca interactiva de ropa urbana de alto rendimiento. Cuenta con catálogo dinámico de productos, pasarela de pagos segura y un panel de administración personalizado.",
           architecture: ["React", "Node.js", "Express", "Tailwind CSS", "MongoDB"],
           metrics: ["En Producción", "Pasarela de Pago", "Panel Admin"]
+        },
+        {
+          title: "Plataforma Inmobiliaria Premium (Showcase)",
+          description: "Una demo frontend de alta gama diseñada específicamente para el nicho inmobiliario. Cuenta con una interfaz moderna y totalmente responsiva, animaciones fluidas y un diseño de catálogo de propiedades orientado a la conversión.",
+          architecture: ["Next.js", "React", "Tailwind CSS", "Framer Motion"],
+          metrics: ["Demo Frontend", "UI de Alta Conversión", "Responsivo"]
         },
         {
           title: "Arquitectura Backend E-Commerce UTN",
